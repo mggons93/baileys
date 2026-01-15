@@ -1,8 +1,3 @@
-
-``` 
-Modified Baileys @daffadevv
-``` 
-
 # WhatsApp Baileys
 
 <p align="center">
